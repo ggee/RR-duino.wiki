@@ -38,5 +38,6 @@ Set the following:
   - Tab to 'Store to EEPROM' and press Enter
   
 ![](https://raw.githubusercontent.com/ggee/RR-duino/master/pictures/pico_rr_duino_set_address.png)
+
 The address is now stored, you can disconnect and unground pin2.
 

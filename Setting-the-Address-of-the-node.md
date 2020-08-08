@@ -1,16 +1,22 @@
 The following assumes you are on a RasperryPi.
 
 ### Install tools
-1. GIT clone https://github.com/manu-fwi/RR-duino project
-2. cd RR-duino/jmri-RR-duino
-  NOTE: If you already downloaded it, you can run 'git pull' to make sure you have the latest.
-3. Install picotui
-	sudo pip3 install picotui
 
-### Configure node address
+GIT clone https://github.com/manu-fwi/RR-duino project
+
+`git clone ttps://github.com/manu-fwi/RR-duino`
+
+  NOTE: If you already downloaded it, you can run 'git pull' to make sure you have the latest.
+
+### Extra software
+Install picotui module for python.
+
+`sudo pip3 install picotui`
+
+### Connect Arduino to PRi and Prepare Node
 1. Add jumper between pin 2 and GND on Arduino
 2. Plugin USB of Arduino to USB port on RPi
-3. Find /dev port pluged into. Run 'dmsg' and look for a line like the following.
+3. Find /dev port plugged into. Run 'dmsg' and look for a line like the following.
 
 It might look like this.
 
@@ -26,8 +32,13 @@ Or might look like this.
 
 Using the first examples, we'll assume it is on /dev/ttyUSB0
 
-4. cd jmri-RR-duino
-5. python3 pico-rr-duino-setup.py
+### Start Configuration Tool
+Change to the config tool directory
+
+    cd RR-duino/jmri-RR-duino
+    python3 ./pico-rr-duino-setup.py
+
+### Configure node address
 
 Set the following:
   - Set port to /dev/ttyUSB0 (or whatever shows in the previous step)
